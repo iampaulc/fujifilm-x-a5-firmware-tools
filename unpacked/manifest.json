@@ -1,0 +1,77 @@
+{
+  "source": "FWUP0016.DAT",
+  "sha256": "0d35e4104b98513154c6fe0f827ef771f7531712386a468612ea652f792baeff",
+  "kind": "LENGTH=",
+  "sections": [
+    {
+      "index": 0,
+      "headerOffset": 0,
+      "dataOffset": 256,
+      "length": 7721472,
+      "version": "C713A-vA4",
+      "dvr": "2.03",
+      "flashOffset": 0,
+      "expectedSum": 939407882,
+      "actualSum": 939407882,
+      "sumMatches": true,
+      "headerLine": "LENGTH=7721472 C713A VER=C713A-vA4 DVR=2.03 SUM=939407882 IPL PTBL SUB1 ND1",
+      "file": "section_00_0x100.bin"
+    },
+    {
+      "index": 1,
+      "headerOffset": 7721732,
+      "dataOffset": 7721984,
+      "length": 131072,
+      "version": "C713A-vA4",
+      "dvr": "2.03",
+      "flashOffset": 0,
+      "expectedSum": 4507262,
+      "actualSum": 4507262,
+      "sumMatches": true,
+      "headerLine": "LENGTH=131072 C713A VER=C713A-vA4 DVR=2.03 SUM=4507262",
+      "file": "section_01_0x75d400.bin"
+    },
+    {
+      "index": 2,
+      "headerOffset": 7853061,
+      "dataOffset": 7853312,
+      "length": 4096,
+      "version": "C713A-vA4",
+      "dvr": null,
+      "flashOffset": 0,
+      "expectedSum": 2326,
+      "actualSum": 2326,
+      "sumMatches": true,
+      "headerLine": "LENGTH=4096  C713A VER=C713A-vA4 SUM=2326",
+      "file": "section_02_0x77d500.bin"
+    },
+    {
+      "index": 3,
+      "headerOffset": 7857413,
+      "dataOffset": 7857664,
+      "length": 23544,
+      "version": "C713A-vA4",
+      "dvr": null,
+      "flashOffset": 0,
+      "expectedSum": 2375165,
+      "actualSum": 2375165,
+      "sumMatches": true,
+      "headerLine": "LENGTH=23544  C713A VER=C713A-vA4 SUM=2375165",
+      "file": "section_03_0x77e600.bin"
+    },
+    {
+      "index": 4,
+      "headerOffset": 7881212,
+      "dataOffset": 7881216,
+      "length": 14149120,
+      "version": "C713A-vA4",
+      "dvr": "2.03",
+      "flashOffset": 26214400,
+      "expectedSum": 1321914702,
+      "actualSum": 1321924487,
+      "sumMatches": false,
+      "headerLine": "LENGTH=14149120 C713A VER=C713A-vA4 DVR=2.03 SUM=1321914702 OFFSET=26214400",
+      "file": "section_04_0x784200.bin"
+    }
+  ]
+}
